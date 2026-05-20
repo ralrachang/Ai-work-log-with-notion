@@ -1,0 +1,26 @@
+# 일일 AI 작업 일지 설정 — 본인 환경에 맞게 복사 후 수정
+# cp config.example.yaml config.yaml
+
+# Claude Code 세션 디렉토리 (보통 그대로 둠)
+claude_projects_dir: ~/.claude/projects
+
+# git log 수집할 레포 목록 (절대 경로 권장)
+repos:
+  - D:\claude_project\notion work
+  # - D:\claude_project\trip planer
+  # - D:\claude_project\new-blog
+
+# 타임존 — 날짜 경계 판단용
+timezone: Asia/Seoul
+
+# 비활성 세션 분리 임계 (분) — 이 시간 이상 갭이면 작업 안 한 것으로 간주
+inactive_gap_minutes: 30
+
+# 작업 0인 날 처리: skip_all | notion_only | always_send
+quiet_day_action: notion_only
+
+# 출력 모듈 on/off (Phase 진행 따라)
+outputs:
+  console: true
+  email: false
+  notion: false
